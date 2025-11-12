@@ -207,3 +207,4 @@ If you're getting `400 Bad Request` or `500 Internal Server Error` when trying t
 - Expenses are sorted by creation date (newest first)
 - The pie chart shows the distribution of expenses by category
 
+# task
